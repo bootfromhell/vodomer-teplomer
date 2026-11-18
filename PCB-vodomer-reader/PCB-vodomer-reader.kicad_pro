@@ -430,13 +430,17 @@
         "uuid": "76dc678b-2f7f-46ab-aba8-e5cb571b6089"
       }
     ],
-    "used_designators": "U1",
+    "used_designators": "#PWR1-29,#PWR218-219,1,C1-9,C156-157,D1-4,J1-8,R1-6,SW1-2,U1-3,Y1",
     "variants": []
   },
   "sheets": [
     [
       "76dc678b-2f7f-46ab-aba8-e5cb571b6089",
       "Root"
+    ],
+    [
+      "3b1d93a6-23f9-456a-b80e-a2ae3b12d42c",
+      "wireless module"
     ]
   ],
   "text_variables": {},
