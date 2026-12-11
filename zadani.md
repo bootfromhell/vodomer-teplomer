@@ -17,7 +17,7 @@ závazný, rozepsaný tvar; při rozporu se ptát, ne hádat).
 Projekt FW 2.7.1: `c:\workspace\mine\programovani\ESP-WROOM-02\ESP-WROOM-02_temp_meas_v2\`
 (`README.md` = platná specifikace chování a polí; jeho `zadani.md` je stará
 v1, 2 min a jedno čidlo — neřídit se jím). Nástěnka pro 2.7.1 je v tomto repu:
-`docs/treti/index.html` → https://barkingbunny.github.io/vodomer-teplomer/treti/.
+`docs/treti/index.html` → https://bootfromhell.github.io/vodomer-teplomer/treti/.
 
 ## Hlavní FW 2.7.1 — referenční chování
 
@@ -297,7 +297,7 @@ statusu, okna po 4 h, měření 60 s.
 | 2026-10-09 | FW 0.6.6 revize spotřeby: `M5.begin()` jen při potřebě displeje, IP5306 přes vlastní instanci `m5::In_I2C`, flash 80 MHz DIO, GPIO15 LOW při Wi-Fi. Úspora okrajová vedle IP5306 (3–15 mA trvale). |
 | 2026-10-09 | RC 150 kHz jako zdroj hodin ve spánku stačí (NTP korekce); přesnější varianta v `optional.md`. |
 | 2026-10-09 | Stav Wi-Fi na displeji (SSID, výsledek posledního okna); ladění tlačítkem „sync teď“ místo UART příkazů. |
-| 2026-10-09 | Nástěnka: hlavní místo `docs/index.html` v tomto repu (https://barkingbunny.github.io/vodomer-teplomer/); kopie v `home-temperature/vodomer/` dočasná. |
+| 2026-10-09 | Nástěnka: hlavní místo `docs/index.html` v tomto repu (https://bootfromhell.github.io/vodomer-teplomer/); kopie v `home-temperature/vodomer/` dočasná. |
 | 2026-10-09 | 1-Wire: interní pull-up vedle externího 4k7 — bez čidla jinak RMT čeká 1 s. |
 | 2026-10-12 | **Finální deska: modul ESP32-C6-WROOM-1** (sekce výše); zamítnuty C2, C3, C61, C5, WROOM-32E/U, nRF52840, ESP8266. |
 | 2026-10-16 | Prototyp M5Stack měří 1745 vzorků bez mezery (9.–12. 10.), výdrž ~2,5–3 dny na IP5306 (`poznamky.md`). Vylepšení se přenášejí zpět na ESP8266 jako projekt `ESP-WROOM-02_temp_meas_v2`. |

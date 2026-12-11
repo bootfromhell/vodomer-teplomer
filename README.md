@@ -1,8 +1,8 @@
 # Vodomer-teplomer
 
-**📈 Měřicí stránka (dvě čidla v jednom kanálu, FW 2.7): https://barkingbunny.github.io/vodomer-teplomer/treti/**
+**📈 Měřicí stránka (dvě čidla v jednom kanálu, FW 2.7): https://bootfromhell.github.io/vodomer-teplomer/treti/**
 
-Starší stránka (jedno čidlo, field1, práh a epizody): https://barkingbunny.github.io/vodomer-teplomer/
+Starší stránka (jedno čidlo, field1, práh a epizody): https://bootfromhell.github.io/vodomer-teplomer/
 
 Nízkoenergetický teploměr (DS18B20) na **M5Stack Basic** (ESP32), čisté
 **ESP-IDF 6.1**. Měří každé 2 min, spí v deep sleep, 3× denně (na USB každé
